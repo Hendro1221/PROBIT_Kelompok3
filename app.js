@@ -14,7 +14,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://probit.vercel.app",
+      "https://probit-kelompok3.vercel.app",
     ],
     credentials: true,
   })
